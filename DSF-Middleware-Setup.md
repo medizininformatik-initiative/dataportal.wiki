@@ -375,14 +375,14 @@ CQL.
 | *        | CLIENT_FLARE_WEBSERVICE_CONNECT_TIMEOUT | Connection timeout in `ms`.           |
 |          | EVALUATION_STRATEGY                     | `structured-query`                    |
 
-## Step 4 - Share site information with central platform
+## Step 5 - Share site information with central platform
 
 Share the following information with the central platform using [this form](https://confluence.imi.med.fau.de/display/ABIDEMI/Feasibility+Setup+DSF+Client):
 - SHA-512 fingerprint of your DSF certificate
 - Identifier of your DSF organization
 - Endpoint URL of your DSF FHIR installation
 
-## Step 5 - Start / Restart DSF instance
+## Step 6 - Start / Restart DSF instance
 
 Simply restart your DSF instance according to your infrastructure setup.
 
