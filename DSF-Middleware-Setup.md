@@ -295,17 +295,7 @@ Take the
 
 _Make sure to mount the client to `/opt/bpe/plugin/` within the container._
 
-## Step 4 - Reconfigure DSF FHIR installation
-
-Add `9fa64c85d81f76b0ce96313023f3f1bd3df73059bc7bf5bd86ba25deac1842ae54103e74669d164d3972f259c657a82594677dc49bfa2a2b0a7b4ed6f34e17ab`
-as an entry to the already existing environment variables of your DSF FHIR instance:
-
-- ORG_HIGHMED_DSF_FHIR_SERVER_USER_THUMBPRINTS
-- ORG_HIGHMED_DSF_FHIR_SERVER_USER_THUMBPRINTS_PERMANENT_DELETE
-
-_Separate this value from any existing ones by using a comma (`,`) as a delimiter._
-
-## Step 5 - Reconfigure DSF BPE installation
+## Step 4 - Reconfigure DSF BPE installation
 
 _The feasibility DSF plugin gets configured using environment variables. All environment variables within this step
 require you to add the prefix `DE_MEDIZININFORMATIK_INITIATIVE_FEASIBILITY_DSF_PROCESS_` to them. It has simply been
@@ -382,14 +372,14 @@ CQL.
 | *        | CLIENT_FLARE_WEBSERVICE_CONNECT_TIMEOUT | Connection timeout in `ms`.           |
 |          | EVALUATION_STRATEGY                     | `structured-query`                    |
 
-## Step 6 - Share site information with central platform
+## Step 5 - Share site information with central platform
 
 Share the following information with the central platform using [this form](https://confluence.imi.med.fau.de/display/ABIDEMI/Feasibility+Setup+DSF+Client):
 - SHA-512 fingerprint of your DSF certificate
 - Identifier of your DSF organization
 - Endpoint URL of your DSF FHIR installation
 
-## Step 7 - Start / Restart DSF instance
+## Step 6 - Start / Restart DSF instance
 
 Simply restart your DSF instance according to your infrastructure setup.
 
