@@ -374,7 +374,7 @@ CQL.
 
 ## Step 5 - Share site information with central platform
 
-Share the following information with the central platform using [this form](https://confluence.imi.med.fau.de/display/ABIDEMI/Feasibility+Setup+DSF+Client):
+Share the following information with the central platform using [this form](https://confluence.imi.med.fau.de/display/ABIDEMI/Feasibility+Setup+DSF+Client) (requires appropriate access rights in order to log in):
 - SHA-512 fingerprint of your DSF certificate
 - Identifier of your DSF organization
 - Endpoint URL of your DSF FHIR installation
