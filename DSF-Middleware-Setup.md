@@ -330,7 +330,7 @@ _This only applies to setups that do **not** use the FLARE component!_
 Connecting to a FHIR server serving a self-signed certificate requires an adjusted Java trust store. The store has to
 contain the certificate chain for said self-signed certificate.
 
-1. Create a Java trust store in `PKCS12` format containing the certificate chain. TODO: link to tool within this repo
+1. Create a Java trust store in `PKCS12` format containing the certificate chain. A tool for doing so can be found in this repository in [util/certs](https://github.com/medizininformatik-initiative/feasibility-deploy/tree/main/util/certs).
 2. Mount the trust store to your DSF BPE instance (depending on your infrastructure setup)
 3. Add the following environment variables to your DSF BPE instance to configure usage of the trust store.
 
