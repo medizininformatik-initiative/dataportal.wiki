@@ -283,8 +283,7 @@ Add the following entries to your `bundle.xml` located at `/opt/fhir/conf/bundle
 ## Step 2 - Install feasibility plugin
 
 Take the
-[feasibility DSF plugin](https://github.com/medizininformatik-initiative/feasibility-deploy/blob/main/assets/feasibility-dsf-process-0.4.0.jar)
-bundled within this repository and mount it to your DSF BPE instance.
+[feasibility DSF plugin](https://github.com/medizininformatik-initiative/feasibility-dsf-process/releases/download/v0.4.0/feasibility-dsf-process-0.4.0.jar) and mount it to your DSF BPE instance.
 
 _Make sure to mount the plugin to `/opt/bpe/process/` within the container._
 
