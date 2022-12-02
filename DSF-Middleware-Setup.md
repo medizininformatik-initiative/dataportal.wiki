@@ -6,8 +6,8 @@ well as reporting back any results of these queries.
 ## Prerequisites
 
 1. Make sure to have a working DSF installation by following the official instructions for either
-    - [HiGHmed members](https://github.com/highmed/highmed-dsf/wiki/HiGHmed-DSF-0.5.5-Deployment)
-    - [non HiGHmed members](https://github.com/highmed/highmed-dsf/wiki/NUM%E2%80%90CODEX-DSF-0.5.5-Deployment)
+    - [HiGHmed members](https://github.com/highmed/highmed-dsf/wiki/HiGHmed-DSF-0.9.0-Deployment)
+    - [non HiGHmed members](https://github.com/highmed/highmed-dsf/wiki/NUM%E2%80%90CODEX-DSF-0.9.0-Deployment)
 
 ## Step 1 - Adjust FHIR configuration
 
