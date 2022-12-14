@@ -26,7 +26,7 @@ Add the following entries to your `bundle.xml` located at `/opt/fhir/conf/bundle
             </tag>
          </meta>
          <extension url="http://highmed.org/fhir/StructureDefinition/extension-certificate-thumbprint">
-            <valueString value="9fa64c85d81f76b0ce96313023f3f1bd3df73059bc7bf5bd86ba25deac1842ae54103e74669d164d3972f259c657a82594677dc49bfa2a2b0a7b4ed6f34e17ab"/>
+            <valueString value="aba665c49a7e5cea2f284a37cc872e8aaae38529738d245721b80f71a957a2581738f6d614cdfbb0cdd13a117163fa9f52ca44390d94d20b1d14105e73ab9706"/>
          </extension>
          <identifier>
             <system value="http://highmed.org/sid/organization-identifier"/>
