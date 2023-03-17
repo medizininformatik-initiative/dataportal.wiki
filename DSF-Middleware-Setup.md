@@ -287,12 +287,15 @@ Take the
 
 _Make sure to mount the plugin to `/opt/bpe/process/` within the container._
 
-## Step 3 - Install HAPI FHIR Client
+## Step 3 - Install Plugins
 
 Take the
-[official HAPI FHIR Client](https://repo1.maven.org/maven2/ca/uhn/hapi/fhir/hapi-fhir-client/5.1.0/hapi-fhir-client-5.1.0.jar) and mount it to your DSF BPE instance.
+following JAR files and mount them to your DSF BPE instance.
 
-_Make sure to mount the client to `/opt/bpe/plugin/` within the container._
+* [official HAPI FHIR Client](https://repo1.maven.org/maven2/ca/uhn/hapi/fhir/hapi-fhir-client/5.1.0/hapi-fhir-client-5.1.0.jar)
+* [Java rate-limiting library Bucket4J](https://repo1.maven.org/maven2/com/bucket4j/bucket4j-core/8.2.0/bucket4j-core-8.2.0.jar)
+
+_Make sure to mount these plugins to `/opt/bpe/plugin/` within the container._
 
 ## Step 4 - Reconfigure DSF BPE installation
 
