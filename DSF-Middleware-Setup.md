@@ -321,6 +321,9 @@ infrastructure setup.
 | CLIENT_STORE_KEY_STORE_PATH          | Path to a Java key store used for authenticating against a FHIR server or proxy using a client certificate. |
 | CLIENT_STORE_KEY_STORE_PASSWORD      | Password for opening the Java key store used for authenticating against a FHIR server or proxy.             |
 | EVALUATION_OBFUSCATE                 | Defines whether the feasibility evaluation result shall be obfuscated.                                      |
+| EVALUATION_OBFUSCATION_SENSITIVITY   | Sets the sensitivity of the Laplace distribution function used for obfuscating the result.
+|
+| EVALUATION_OBFUSCATION_EPSILON       | Sets the epsilon value of the Laplace distribution function used for obfuscating the result.
 
 _Check out the
 [official plugin documentation](https://github.com/medizininformatik-initiative/feasibility-dsf-process/tree/main/feasibility-dsf-process)
