@@ -6,7 +6,7 @@ well as reporting back any results of these queries.
 ## Prerequisites
 
 1. Make sure to have a working DSF installation by following the official instructions for 
-    - Version 0.9.x(current official version till November 2023)
+    - Version 0.9.x (current official version till November 2023)
         - [HiGHmed members][1]
         - [non HiGHmed members][2]
     - Version 1.x.y (testing version, becoming official version in November 2023)
