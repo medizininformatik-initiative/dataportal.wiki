@@ -63,6 +63,8 @@ infrastructure setup.
 | EVALUATION_OBFUSCATE                 | Defines whether the feasibility evaluation result shall be obfuscated.                                      |
 | EVALUATION_OBFUSCATION_SENSITIVITY   | Sets the sensitivity of the Laplace distribution function used for obfuscating the result.                  |
 | EVALUATION_OBFUSCATION_EPSILON       | Sets the epsilon value of the Laplace distribution function used for obfuscating the result.                |
+| RATE_LIMIT_COUNT                     | Sets the hard limit for the maximum allowed number of requests during the configured rate limit interval after no further requests will be processed.
+| RATE_LIMIT_INTERVAL_DURATION         | Sets the size of the time window used for calculating the request rate. The value is required to be given in the [ISO 8601 format][10] (e.g. "PT1H30M10S").
 
 _Check out the
 [official plugin documentation](https://github.com/medizininformatik-initiative/feasibility-dsf-process/tree/main/feasibility-dsf-process)
