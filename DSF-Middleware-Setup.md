@@ -7,10 +7,10 @@ well as reporting back any results of these queries.
 
 1. Make sure to have a working DSF installation by following the official instructions for 
     - Version 0.9.x(current official version till November 2023)
-        - [HiGHmed members](https://github.com/highmed/highmed-dsf/wiki/HiGHmed-DSF-0.9.0-Deployment)
-        - [non HiGHmed members](https://github.com/highmed/highmed-dsf/wiki/NUM%E2%80%90CODEX-DSF-0.9.3-Deployment)
+        - [HiGHmed members][1]
+        - [non HiGHmed members][2]
     - Version 1.x.y (testing version, becoming official version in November 2023)
-        - [DSF Installation Guide](https://dsf.dev/stable/maintain/install.html)
+        - [DSF Installation Guide][3]
 
 ## Step 1 - Adjust FHIR configuration
 
@@ -20,8 +20,8 @@ Send a mail requesting the current allow list FHIR bundle for the MII to gth-gec
 
 Take the feasibility DSF plugin:
 
-- for DSF version 0.9x: [feasibility DSF plugin version 0.6.2](https://github.com/medizininformatik-initiative/feasibility-dsf-process/releases/download/v0.6.2/feasibility-dsf-process-0.6.2.jar)
-- for DSF version 1.x.y: [feasibility DSF plugin version 1.0.0.0](https://github.com/medizininformatik-initiative/feasibility-dsf-process/releases/download/v1.0.0.0/feasibility-dsf-process-1.0.0.0.jar)
+- for DSF version 0.9x: [feasibility DSF plugin version 0.6.2][4]
+- for DSF version 1.x.y: [feasibility DSF plugin version 1.0.0.0][5]
 
 and mount it to your DSF BPE instance.
 
@@ -32,8 +32,8 @@ _Make sure to mount the plugin to `/opt/bpe/process/` within the container._
 If your using DSF version 0.9.x and the feasibility plugin version 0.6.2 take the
 following JAR files and mount them to your DSF BPE instance.
 
-* [official HAPI FHIR Client](https://repo1.maven.org/maven2/ca/uhn/hapi/fhir/hapi-fhir-client/5.1.0/hapi-fhir-client-5.1.0.jar)
-* [Java rate-limiting library Bucket4J](https://repo1.maven.org/maven2/com/bucket4j/bucket4j-core/8.2.0/bucket4j-core-8.2.0.jar)
+* [official HAPI FHIR Client][6]
+* [Java rate-limiting library Bucket4J][7]
 
 _Make sure to mount these plugins to `/opt/bpe/plugin/` within the container._
 
@@ -64,10 +64,10 @@ infrastructure setup.
 | EVALUATION_OBFUSCATION_SENSITIVITY   | Sets the sensitivity of the Laplace distribution function used for obfuscating the result.                  |
 | EVALUATION_OBFUSCATION_EPSILON       | Sets the epsilon value of the Laplace distribution function used for obfuscating the result.                |
 | RATE_LIMIT_COUNT                     | Sets the hard limit for the maximum allowed number of requests during the configured rate limit interval after no further requests will be processed.
-| RATE_LIMIT_INTERVAL_DURATION         | Sets the size of the time window used for calculating the request rate. The value is required to be given in the [ISO 8601 format][10] (e.g. "PT1H30M10S").
+| RATE_LIMIT_INTERVAL_DURATION         | Sets the size of the time window used for calculating the request rate. The value is required to be given in the [ISO 8601 format][8] (e.g. "PT1H30M10S").
 
 _Check out the
-[official plugin documentation](https://github.com/medizininformatik-initiative/feasibility-dsf-process/tree/main/feasibility-dsf-process)
+[official plugin documentation][9]
 for more information on these settings and their default values._
 
 ### Connect to a FHIR server serving a self-signed certificate
@@ -77,7 +77,7 @@ _This only applies to setups that do **not** use the FLARE component!_
 Connecting to a FHIR server serving a self-signed certificate requires an adjusted Java trust store. The store has to
 contain the certificate chain for said self-signed certificate.
 
-1. Create a Java trust store in `PKCS12` format containing the certificate chain. A tool for doing so can be found in this repository in [util/certs](https://github.com/medizininformatik-initiative/feasibility-deploy/tree/57ce23330d24c577a96d4d47aa03c0f1916865ee/util/certs).
+1. Create a Java trust store in `PKCS12` format containing the certificate chain. A tool for doing so can be found in this repository in [util/certs][10].
 2. Mount the trust store to your DSF BPE instance (depending on your infrastructure setup)
 3. Add the following environment variables to your DSF BPE instance to configure usage of the trust store.
 
@@ -101,13 +101,12 @@ server.
 ### Connect to FHIR server without CQL support
 
 Using a FHIR server that does **not** support CQL requires the usage of
-the [FLARE](https://github.com/rwth-imi/flare-query) component as a mediator. It will take care of translating
+the [FLARE][11] component as a mediator. It will take care of translating
 feasibility queries into a FHIR search format. This format allows to communicate with FHIR servers that do not support
 CQL.
 
 1. Consult
-   the [official documentation](https://github.com/medizininformatik-initiative/feasibility-deploy/tree/main/feasibility-triangle)
-   on how to configure the FLARE component.
+   the [official documentation][12] on how to configure the FLARE component.
 
 2. Add the following environment variables to your DSF BPE instance to bind the feasibility process to your FLARE
    instance.
@@ -120,7 +119,7 @@ CQL.
 
 ## Step 5 - Share site information with central platform
 
-Share the following information with the central platform using [this form](https://confluence.imi.med.fau.de/display/ABIDEMI/Feasibility+Setup+DSF+Client) (requires appropriate access rights in order to log in):
+Share the following information with the central platform using [this form][13] (requires appropriate access rights in order to log in):
 - SHA-512 fingerprint of your DSF certificate
 - Identifier of your DSF organization
 - Endpoint URL of your DSF FHIR installation
@@ -130,3 +129,17 @@ Share the following information with the central platform using [this form](http
 Simply restart your DSF instance according to your infrastructure setup.
 
 If you chose to connect to a FHIR server through FLARE you may need to start / restart this component as well.
+
+[1]: <https://github.com/highmed/highmed-dsf/wiki/HiGHmed-DSF-0.9.0-Deployment>
+[2]: <https://github.com/highmed/highmed-dsf/wiki/NUM%E2%80%90CODEX-DSF-0.9.3-Deployment>
+[3]: <https://dsf.dev/stable/maintain/install.html>
+[4]: <https://github.com/medizininformatik-initiative/feasibility-dsf-process/releases/download/v0.6.2/feasibility-dsf-process-0.6.2.jar>
+[5]: <https://github.com/medizininformatik-initiative/feasibility-dsf-process/releases/download/v1.0.0.0/feasibility-dsf-process-1.0.0.0.jar>
+[6]: <https://repo1.maven.org/maven2/ca/uhn/hapi/fhir/hapi-fhir-client/5.1.0/hapi-fhir-client-5.1.0.jar>
+[7]: <https://repo1.maven.org/maven2/com/bucket4j/bucket4j-core/8.2.0/bucket4j-core-8.2.0.jar>
+[8]: <https://en.wikipedia.org/wiki/ISO_8601#Durations>
+[9]: <https://github.com/medizininformatik-initiative/feasibility-dsf-process/tree/main/feasibility-dsf-process>
+[10]: <https://github.com/medizininformatik-initiative/feasibility-deploy/tree/57ce23330d24c577a96d4d47aa03c0f1916865ee/util/certs>
+[11]: <https://github.com/medizininformatik-initiative/flare>
+[12]: <https://github.com/medizininformatik-initiative/feasibility-deploy/tree/main/feasibility-triangle>
+[13]: <https://confluence.imi.med.fau.de/display/ABIDEMI/Feasibility+Setup+DSF+Client>
