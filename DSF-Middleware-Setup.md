@@ -5,9 +5,12 @@ well as reporting back any results of these queries.
 
 ## Prerequisites
 
-1. Make sure to have a working DSF installation by following the official instructions for either
-    - [HiGHmed members](https://github.com/highmed/highmed-dsf/wiki/HiGHmed-DSF-0.9.0-Deployment)
-    - [non HiGHmed members](https://github.com/highmed/highmed-dsf/wiki/NUM%E2%80%90CODEX-DSF-0.9.0-Deployment)
+1. Make sure to have a working DSF installation by following the official instructions for 
+    - Version 0.9.x(current official version till mid of November 2023)
+        - [HiGHmed members](https://github.com/highmed/highmed-dsf/wiki/HiGHmed-DSF-0.9.0-Deployment)
+        - [non HiGHmed members](https://github.com/highmed/highmed-dsf/wiki/NUM%E2%80%90CODEX-DSF-0.9.3-Deployment)
+    - Version 1.x.y (testing version, becoming official version in November 2023)
+        - [DSF Installation Guide](https://dsf.dev/stable/maintain/install.html)
 
 ## Step 1 - Adjust FHIR configuration
 
@@ -15,14 +18,18 @@ Send a mail requesting the current allow list FHIR bundle for the MII to gth-gec
 
 ## Step 2 - Install feasibility plugin
 
-Take the
-[feasibility DSF plugin](https://github.com/medizininformatik-initiative/feasibility-dsf-process/releases/download/v0.6.2/feasibility-dsf-process-0.6.2.jar) and mount it to your DSF BPE instance.
+Take the feasibility DSF plugin:
+
+- for DSF version 0.9x: [feasibility DSF plugin version 0.6.2](https://github.com/medizininformatik-initiative/feasibility-dsf-process/releases/download/v0.6.2/feasibility-dsf-process-0.6.2.jar)
+- for DSF version 1.x.y: [feasibility DSF plugin version 1.0.0.0](https://github.com/medizininformatik-initiative/feasibility-dsf-process/releases/download/v1.0.0.0/feasibility-dsf-process-1.0.0.0.jar)
+
+and mount it to your DSF BPE instance.
 
 _Make sure to mount the plugin to `/opt/bpe/process/` within the container._
 
-## Step 3 - Install Plugins
+## Step 3 - Install Plugins (_DSF version 0.9.x only_)
 
-Take the
+If your using DSF version 0.9.x and the feasibility plugin version 0.6.2 take the
 following JAR files and mount them to your DSF BPE instance.
 
 * [official HAPI FHIR Client](https://repo1.maven.org/maven2/ca/uhn/hapi/fhir/hapi-fhir-client/5.1.0/hapi-fhir-client-5.1.0.jar)
