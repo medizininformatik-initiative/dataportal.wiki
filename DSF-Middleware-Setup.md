@@ -6,7 +6,7 @@ well as reporting back any results of these queries.
 ## Prerequisites
 
 1. Make sure to have a working DSF installation by following the official instructions for 
-    - Version 0.9.x(current official version till mid of November 2023)
+    - Version 0.9.x(current official version till November 2023)
         - [HiGHmed members](https://github.com/highmed/highmed-dsf/wiki/HiGHmed-DSF-0.9.0-Deployment)
         - [non HiGHmed members](https://github.com/highmed/highmed-dsf/wiki/NUM%E2%80%90CODEX-DSF-0.9.3-Deployment)
     - Version 1.x.y (testing version, becoming official version in November 2023)
