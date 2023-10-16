@@ -14,7 +14,7 @@ well as reporting back any results of these queries.
 
 ## Step 1 - Adjust FHIR configuration
 
-Send a mail requesting the current allow list FHIR bundle for the MII to gth-gecko@hhn.dev and follow the instructions given in the response.
+Send a mail requesting the current allow list FHIR bundle for the MII to gth-gecko@hs-heilbronn.de and follow the instructions given in the response.
 
 ## Step 2 - Install feasibility plugin
 
