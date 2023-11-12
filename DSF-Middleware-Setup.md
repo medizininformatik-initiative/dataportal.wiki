@@ -6,10 +6,10 @@ well as reporting back any results of these queries.
 ## Prerequisites
 
 1. Make sure to have a working DSF installation by following the official instructions for 
-    - Version 0.9.x (current official version till November 2023)
+    - Version 0.9.x (**deprecated version since November 2023, please update**)
         - [HiGHmed members][1]
         - [non HiGHmed members][2]
-    - Version 1.x.y (testing version, becoming official version in November 2023)
+    - Version 1.x.y (current version)
         - [DSF Installation Guide][3]
 
 ## Step 1 - Adjust FHIR configuration
@@ -20,8 +20,8 @@ Send a mail requesting the current allow list FHIR bundle for the MII to gth-gec
 
 Take the feasibility DSF plugin:
 
-- for DSF version 0.9x: [feasibility DSF plugin version 0.6.2][4]
-- for DSF version 1.x.y: [feasibility DSF plugin version 1.0.0.0][5]
+- for DSF version 0.9x: [feasibility DSF plugin version 0.6.2][4] (**deprecated**)
+- for DSF version 1.x.y: [feasibility DSF plugin version 1.0.0.1][5]
 
 and mount it to your DSF BPE instance.
 
@@ -134,7 +134,7 @@ If you chose to connect to a FHIR server through FLARE you may need to start / r
 [2]: <https://github.com/highmed/highmed-dsf/wiki/NUM%E2%80%90CODEX-DSF-0.9.3-Deployment>
 [3]: <https://dsf.dev/stable/maintain/install.html>
 [4]: <https://github.com/medizininformatik-initiative/feasibility-dsf-process/releases/download/v0.6.2/feasibility-dsf-process-0.6.2.jar>
-[5]: <https://github.com/medizininformatik-initiative/feasibility-dsf-process/releases/download/v1.0.0.0/feasibility-dsf-process-1.0.0.0.jar>
+[5]: <https://github.com/medizininformatik-initiative/feasibility-dsf-process/releases/download/v1.0.0.1/feasibility-dsf-process-1.0.0.1.jar>
 [6]: <https://repo1.maven.org/maven2/ca/uhn/hapi/fhir/hapi-fhir-client/5.1.0/hapi-fhir-client-5.1.0.jar>
 [7]: <https://repo1.maven.org/maven2/com/bucket4j/bucket4j-core/8.2.0/bucket4j-core-8.2.0.jar>
 [8]: <https://en.wikipedia.org/wiki/ISO_8601#Durations>
