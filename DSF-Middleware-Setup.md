@@ -70,6 +70,26 @@ _Check out the
 [official plugin documentation][9]
 for more information on these settings and their default values._
 
+The plugin consists of 2 seperate BPE processes where only one of them needs to be running. Which process is needed depends on the role of the DSF organization in the Medizininformatik-Initiative. The BPE provides the option to exclude processes from being actively deployed by specifying the process identifier and version (first 2 version numbers of the feasibility plugin, e.q. `1.0` for plugin version `1.0.0.1`) as value of the BPE environment variable `DEV_DSF_BPE_PROCESS_EXCLUDED`. Below are the exclusions listed by organization role:
+
+  - **DIC:**
+  ```yaml
+         DEV_DSF_BPE_PROCESS_EXCLUDED: |
+           medizininformatik-initiativede_feasibilityRequest|1.0
+  ```
+  - **DMS:**
+  ```yaml
+         DEV_DSF_BPE_PROCESS_EXCLUDED: |
+           medizininformatik-initiativede_feasibilityRequest|1.0
+  ```
+  - **HRP:**
+  ```yaml
+         DEV_DSF_BPE_PROCESS_EXCLUDED: |
+           medizininformatik-initiativede_feasibilityExecute|1.0
+  ```
+
+  _Additional processes may be listed in your process exclude config._
+
 ### Connect to a FHIR server serving a self-signed certificate
 
 _This only applies to setups that do **not** use the FLARE component!_
