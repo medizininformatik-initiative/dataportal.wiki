@@ -21,7 +21,7 @@ Send a mail requesting the current allow list FHIR bundle for the MII to gth-gec
 Take the feasibility DSF plugin:
 
 - for DSF version 0.9x: [feasibility DSF plugin version 0.6.2][4] (**deprecated**)
-- for DSF version 1.x.y: [feasibility DSF plugin version 1.0.0.1][5]
+- for DSF version 1.x.y: [feasibility DSF plugin version 1.0.0.3][5]
 
 and mount it to your DSF BPE instance.
 
@@ -70,7 +70,7 @@ _Check out the
 [official plugin documentation][9]
 for more information on these settings and their default values._
 
-The plugin consists of 2 seperate BPE processes where only one of them needs to be running. Which process is needed depends on the role of the DSF organization in the Medizininformatik-Initiative. The BPE provides the option to exclude processes from being actively deployed by specifying the process identifier and version (first 2 version numbers of the feasibility plugin, e.q. `1.0` for plugin version `1.0.0.1`) as value of the BPE environment variable `DEV_DSF_BPE_PROCESS_EXCLUDED`. Below are the exclusions listed by organization role:
+The plugin consists of 2 seperate BPE processes where only one of them needs to be running. Which process is needed depends on the role of the DSF organization in the Medizininformatik-Initiative. The BPE provides the option to exclude processes from being actively deployed by specifying the process identifier and version (first 2 version numbers of the feasibility plugin, e.q. `1.0` for plugin version `1.0.0.3`) as value of the BPE environment variable `DEV_DSF_BPE_PROCESS_EXCLUDED`. Below are the exclusions listed by organization role:
 
   - **DIC:**
   ```yaml
@@ -154,7 +154,7 @@ If you chose to connect to a FHIR server through FLARE you may need to start / r
 [2]: <https://github.com/highmed/highmed-dsf/wiki/NUM%E2%80%90CODEX-DSF-0.9.3-Deployment>
 [3]: <https://dsf.dev/stable/maintain/install.html>
 [4]: <https://github.com/medizininformatik-initiative/feasibility-dsf-process/releases/download/v0.6.2/feasibility-dsf-process-0.6.2.jar>
-[5]: <https://github.com/medizininformatik-initiative/feasibility-dsf-process/releases/download/v1.0.0.1/feasibility-dsf-process-1.0.0.1.jar>
+[5]: <https://github.com/medizininformatik-initiative/feasibility-dsf-process/releases/download/v1.0.0.3/feasibility-dsf-process-1.0.0.3.jar>
 [6]: <https://repo1.maven.org/maven2/ca/uhn/hapi/fhir/hapi-fhir-client/5.1.0/hapi-fhir-client-5.1.0.jar>
 [7]: <https://repo1.maven.org/maven2/com/bucket4j/bucket4j-core/8.2.0/bucket4j-core-8.2.0.jar>
 [8]: <https://en.wikipedia.org/wiki/ISO_8601#Durations>
