@@ -134,7 +134,7 @@ CQL.
 | Optional | Environment Variable                    | Value                                 |
 |----------|-----------------------------------------|---------------------------------------|
 |          | CLIENT_FLARE_BASE_URL        | Base URL to the FLARE component.      |
-| *        | CLIENT_FLARE_CONNECT_TIMEOUT | Connection timeout in `ms`.           |
+| *        | CLIENT_FLARE_TIMEOUT_CONNECT | Connection timeout in `ms`.           |
 |          | EVALUATION_STRATEGY                     | `structured-query`                    |
 
 ## Step 5 - Share site information with central platform
