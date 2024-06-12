@@ -77,11 +77,6 @@ The plugin consists of 2 seperate BPE processes where only one of them needs to 
          DEV_DSF_BPE_PROCESS_EXCLUDED: |
            medizininformatik-initiativede_feasibilityRequest|1.0
   ```
-  - **DMS:**
-  ```yaml
-         DEV_DSF_BPE_PROCESS_EXCLUDED: |
-           medizininformatik-initiativede_feasibilityRequest|1.0
-  ```
   - **HRP:**
   ```yaml
          DEV_DSF_BPE_PROCESS_EXCLUDED: |
