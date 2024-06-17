@@ -120,7 +120,7 @@ CQL.
 | *        | CLIENT_FLARE_TIMEOUT_CONNECT            | Connection timeout in `ms`.           |
 |          | EVALUATION_STRATEGY                     | `structured-query`                    |
 
-## Step 5 - Start / Restart DSF instance
+## Step 4 - Start / Restart DSF instance
 
 Simply restart your DSF instance according to your infrastructure setup.
 
