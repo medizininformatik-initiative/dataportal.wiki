@@ -54,7 +54,7 @@ left out for brevity.
 | RATE_LIMIT_COUNT                        | Sets the hard limit for the maximum allowed number of requests during the configured rate limit interval after no further requests will be processed.      |
 | RATE_LIMIT_INTERVAL_DURATION            | Sets the size of the time window used for calculating the request rate. The value is required to be given in the [ISO 8601 format][4] (e.g. "PT1H30M10S"). |
 
-> [!NOTE]
+> [!TIP]
 > Check out the [official plugin documentation][5] for more information on these settings and their default values.
 
 The plugin consists of 2 seperate BPE processes where only one of them needs to be running. Which process is needed depends on the role of the DSF organization in the Medizininformatik-Initiative. The BPE provides the option to exclude processes from being actively deployed by specifying the process identifier and version (first 2 version numbers of the feasibility plugin, e.q. `1.0` for plugin version `1.0.0.5`) as value of the BPE environment variable `DEV_DSF_BPE_PROCESS_EXCLUDED`. Below are the exclusions listed by organization role:
