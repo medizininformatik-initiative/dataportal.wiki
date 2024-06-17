@@ -23,7 +23,7 @@ Download the latest release version of the [feasibility DSF plugin (version 1.0.
 Add the following additional environment variables to your DSF BPE instance as you see fit, according to your
 infrastructure setup.
 
-> [!NOTE]
+> [!IMPORTANT]
 > The feasibility DSF plugin gets configured using environment variables. All environment variables within this step
 require you to add the prefix `DE_MEDIZININFORMATIK_INITIATIVE_FEASIBILITY_DSF_PROCESS_` to them. It has simply been
 left out for brevity.
