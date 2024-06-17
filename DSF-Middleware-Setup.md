@@ -9,7 +9,7 @@ Make sure to have a working DSF installation by following the [DSF Installation 
 
 ## Step 1 - Adjust FHIR configuration
 
-Register your organisation in the [allow list management tool][2] and assign it as member to the parent organization `medizininformatik-initiative.de`. After approval upload the new allow list to your DSF FHIR instance.
+Register your organisation in the [Allow List Management Portal][2] and assign it as member to the parent organization `medizininformatik-initiative.de`. After approval upload the new allow list to your DSF FHIR instance.
 
 ## Step 2 - Install feasibility plugin
 
