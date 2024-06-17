@@ -37,13 +37,13 @@ left out for brevity.
 | CLIENT_STORE_AUTH_BEARER_TOKEN          | Bearer token used for authentication against a client target. Do not prefix this with `Bearer `!                                                           |
 | CLIENT_STORE_AUTH_BASIC_USERNAME        | Username for basic authentication against a FHIR server client target.                                                                                     |
 | CLIENT_STORE_AUTH_BASIC_PASSWORD        | Password for basic authentication against a FHIR server client target.                                                                                     |
-| CLIENT_STORE_TIMEOUT_CONNECT            | Timeout for establishing a connection to a FHIR server client target in ms.                                                                                |
 | CLIENT_STORE_AUTH_OAUTH_CLIENT_ID       | Client ID for authentication against a OpenID Connect provider to gain access token for FHIR server client target.                                         |
 | CLIENT_STORE_AUTH_OAUTH_CLIENT_PASSWORD | Client Password for authentication against a OpenID Connect provider to gain access token for FHIR server client target.                                   |
 | CLIENT_STORE_AUTH_OAUTH_PROXY_HOST      | Forward proxy host for connecting to OpenID Connect provider.                                                                                              |
 | CLIENT_STORE_AUTH_OAUTH_PROXY_PORT      | Forward proxy port for connecting to OpenID Connect provider.                                                                                              |
 | CLIENT_STORE_AUTH_OAUTH_PROXY_USERNAME  | Username for a forward proxy for connecting to OpenID Connect provider if it requires one.                                                                 |
 | CLIENT_STORE_AUTH_OAUTH_PROXY_PASSWORD  | Password for a forward proxy for connecting to OpenID Connect provider if it requires one.                                                                 |
+| CLIENT_STORE_TIMEOUT_CONNECT            | Timeout for establishing a connection to a FHIR server client target in ms.                                                                                |
 | CLIENT_STORE_TIMEOUT_CONNECT_REQUEST    | Timeout for requesting a connection to a FHIR server client target in ms.                                                                                  |
 | CLIENT_STORE_TIMEOUT_SOCKET             | Timeout for blocking a read / write network operation to a FHIR server without failing in ms.                                                              |
 | CLIENT_STORE_KEY_STORE_PATH             | Path to a Java key store used for authenticating against a FHIR server or proxy using a client certificate.                                                |
