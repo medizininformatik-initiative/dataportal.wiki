@@ -19,7 +19,7 @@ Download the latest release version of the [feasibility DSF plugin (version 1.0.
 > Make sure to mount the plugin to `/opt/bpe/process/` within the container.
 
 > [!WARNING]
-> Remove any old version of this plugin. Be aware that versions before 1.0.0.5 have a different filename (`feasibility-dsf-process-[VERSION].jar`).
+> Remove any old version of the plugin. Be aware that versions before 1.0.0.5 have a different filename (`feasibility-dsf-process-[VERSION].jar`).
 
 ## Step 3 - Reconfigure DSF BPE installation
 
