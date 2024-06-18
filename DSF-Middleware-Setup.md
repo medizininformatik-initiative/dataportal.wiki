@@ -40,6 +40,7 @@ left out for brevity.
 | CLIENT_STORE_AUTH_BEARER_TOKEN          | Bearer token used for authentication against a client target. Do not prefix this with `Bearer `!                                                           |
 | CLIENT_STORE_AUTH_BASIC_USERNAME        | Username for basic authentication against a FHIR server client target.                                                                                     |
 | CLIENT_STORE_AUTH_BASIC_PASSWORD        | Password for basic authentication against a FHIR server client target.                                                                                     |
+| CLIENT_STORE_AUTH_OAUTH_TOKEN_URL       | URL of OpenID Connect provider token endpoint (e.g. `https://auth.example.com/realms/foo/protocol/openid-connect/token`                                         |
 | CLIENT_STORE_AUTH_OAUTH_CLIENT_ID       | Client ID for authentication against a OpenID Connect provider to gain access token for FHIR server client target.                                         |
 | CLIENT_STORE_AUTH_OAUTH_CLIENT_PASSWORD | Client Password for authentication against a OpenID Connect provider to gain access token for FHIR server client target.                                   |
 | CLIENT_STORE_AUTH_OAUTH_PROXY_HOST      | Forward proxy host for connecting to OpenID Connect provider.                                                                                              |
