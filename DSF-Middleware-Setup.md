@@ -13,7 +13,7 @@ Register your organisation in the [Allow List Management Portal][2] and assign i
 
 ## Step 2 - Install feasibility plugin
 
-Download the latest release version of the [feasibility DSF plugin (version 1.0.0.6)][3] and mount it to your DSF BPE instance.
+Download the latest release version of the [feasibility DSF plugin (version 1.0.0.7)][3] and mount it to your DSF BPE instance.
 
 > [!IMPORTANT]
 > Make sure to mount the plugin to `/opt/bpe/process/` within the container.
@@ -132,7 +132,7 @@ If you chose to connect to a FHIR server through FLARE you may need to start / r
 
 [1]: <https://dsf.dev/stable/maintain/install.html>
 [2]: <https://dsf.dev/stable/maintain/allowList-mgm.html>
-[3]: <https://github.com/medizininformatik-initiative/mii-process-feasibility/releases/download/v1.0.0.6/mii-process-feasibility-1.0.0.6.jar>
+[3]: <https://github.com/medizininformatik-initiative/mii-process-feasibility/releases/download/v1.0.0.7/mii-process-feasibility-1.0.0.7.jar>
 [4]: <https://en.wikipedia.org/wiki/ISO_8601#Durations>
 [5]: <https://github.com/medizininformatik-initiative/mii-process-feasibility/tree/develop/mii-process-feasibility>
 [6]: <https://github.com/medizininformatik-initiative/feasibility-deploy/tree/57ce23330d24c577a96d4d47aa03c0f1916865ee/util/certs>
