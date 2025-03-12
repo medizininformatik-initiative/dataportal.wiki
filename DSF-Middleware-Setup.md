@@ -147,7 +147,7 @@ For CQL queries, the bpe debug logs contain the URL to the Measure resource in y
 You can retrieve the Measure resource by opening the URL with an HTTP client and using the configured authentication
 method, if any, of your data FHIR store. The Measure resource contains a reference to the Library resource, which may
 have to be prefixed with the data FHIR store base url and then can be opened the same way. The Library resource contains
-the base64 encoded CQL query, which can be decoded using, for example, the command line tool base64.
+the base64 encoded CQL query, which can be decoded using, for example, the command line tool `base64`.
 
 The following code snippet shows how to retrieve the CQL query using Linux command line tools and basic authentication
 for accessing the data FHIR store:
