@@ -138,7 +138,8 @@ against the data FHIR store and the result count of the MeasureReport sent back 
 
 ### Structured Query
 
-For Structured Queries, you can enable the debug logs of your Flare instance to log the evaluated query.
+For Structured Queries, you can enable the debug logs of your Flare instance by setting the environment variable `LOG_LEVEL`
+to `debug`. Then the logs will contain the evaluated query.
 
 ### CQL Query
 
