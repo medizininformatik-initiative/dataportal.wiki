@@ -1,3 +1,7 @@
+> [!WARNING]
+> This documentation is **outdated** as of version 1.0.0.8 of the feasibility plugin.
+> Please refer to the [feasibility process wiki](https://github.com/medizininformatik-initiative/mii-process-feasibility/wiki) for up-to-date documentation of the feasibility plugin.
+
 # DSF Middleware Setup
 
 The DSF middleware connects your site to the central platform. This allows it to receive feasibility query requests as
